@@ -1,0 +1,184 @@
+[
+  {
+    "intent": "fees",
+    "variations": [
+      "what are your fees",
+      "fees kitni hai",
+      "course price",
+      "how much does it cost",
+      "jee coaching fees",
+      "price of classes",
+      "kitna paisa lagega",
+      "total fees",
+      "installments available"
+    ],
+    "answer": "Fees usually range between ₹50,000 and ₹1,20,000 depending on the program. We also offer installment options."
+  },
+  {
+    "intent": "location",
+    "variations": [
+      "where are you located",
+      "location",
+      "address kya hai",
+      "institute kaha hai",
+      "where is your center",
+      "exact address",
+      "near which area"
+    ],
+    "answer": "We are located in Andheri West, Mumbai. I can share the exact address or Google Maps link if needed."
+  },
+  {
+    "intent": "demo",
+    "variations": [
+      "do you offer demo classes",
+      "trial class hai kya",
+      "demo milta hai",
+      "can i try before joining",
+      "free trial available",
+      "demo class kab hai"
+    ],
+    "answer": "Yes, we offer 2 free demo classes so you can evaluate before enrolling."
+  },
+  {
+    "intent": "courses",
+    "variations": [
+      "what courses do you offer",
+      "jee preparation available",
+      "which exams do you cover",
+      "courses kya hai",
+      "jee main advanced coaching",
+      "foundation courses available"
+    ],
+    "answer": "We offer JEE Main, Advanced, and foundation programs for different levels."
+  },
+  {
+    "intent": "batch_size",
+    "variations": [
+      "batch size",
+      "how many students per class",
+      "class strength",
+      "kitne students hote hai",
+      "crowded classes?"
+    ],
+    "answer": "Each batch has around 30–40 students to ensure proper attention."
+  },
+  {
+    "intent": "timings",
+    "variations": [
+      "class timings",
+      "schedule kya hai",
+      "timing batao",
+      "when are classes held",
+      "weekend batches?"
+    ],
+    "answer": "We have both weekday and weekend batches with flexible timing options."
+  },
+  {
+    "intent": "admission",
+    "variations": [
+      "how to join",
+      "admission process",
+      "enroll kaise kare",
+      "how do i register",
+      "steps to join"
+    ],
+    "answer": "You can enroll by visiting our center or filling out a simple registration form. I can guide you through the process."
+  },
+  {
+    "intent": "faculty",
+    "variations": [
+      "who are the teachers",
+      "faculty details",
+      "teachers experience",
+      "kaun padhata hai",
+      "are teachers experienced"
+    ],
+    "answer": "Our faculty includes experienced educators with strong backgrounds in JEE preparation."
+  },
+  {
+    "intent": "results",
+    "variations": [
+      "results kya hai",
+      "success rate",
+      "previous results",
+      "jee rank results",
+      "how many students selected"
+    ],
+    "answer": "We have consistently produced top ranks in JEE with many students qualifying every year."
+  },
+  {
+    "intent": "study_material",
+    "variations": [
+      "study material milta hai",
+      "do you provide notes",
+      "books included",
+      "material kya dete ho"
+    ],
+    "answer": "Yes, we provide comprehensive study material, notes, and practice tests."
+  },
+  {
+    "intent": "online_classes",
+    "variations": [
+      "online classes available",
+      "do you teach online",
+      "remote classes",
+      "zoom classes hai kya"
+    ],
+    "answer": "Yes, we offer both offline and online classes for flexibility."
+  },
+  {
+    "intent": "test_series",
+    "variations": [
+      "test series available",
+      "mock tests hai kya",
+      "practice exams",
+      "weekly tests?"
+    ],
+    "answer": "We conduct regular tests and provide full-length mock exams to track progress."
+  },
+  {
+    "intent": "doubt_support",
+    "variations": [
+      "doubt solving",
+      "can i ask doubts",
+      "extra help milta hai",
+      "doubt sessions?"
+    ],
+    "answer": "Yes, we have dedicated doubt-solving sessions and one-on-one support."
+  },
+  {
+    "intent": "contact",
+    "variations": [
+      "contact number",
+      "phone number",
+      "how to contact",
+      "call kaise kare"
+    ],
+    "answer": "You can contact us via phone or visit our center. I can share the contact details."
+  },
+  {
+  "intent": "greeting",
+  "variations": [
+    "hi",
+    "hello",
+    "hey",
+    "hii",
+    "good morning",
+    "good evening",
+    "yo"
+  ],
+  "answer": "Hey! How can I help you with our coaching programs today?"
+},
+{
+  "intent": "goodbye",
+  "variations": [
+    "bye",
+    "goodbye",
+    "see you",
+    "thanks bye",
+    "talk later",
+    "ok bye"
+  ],
+  "answer": "Alright! Feel free to reach out anytime. Good luck!"
+}
+]
